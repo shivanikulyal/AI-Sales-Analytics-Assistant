@@ -4,109 +4,123 @@
 
 AI Sales Analytics Assistant is an end-to-end Data Analytics project that combines Python, SQL, Power BI, Streamlit, and Generative AI to analyze sales data and generate business insights.
 
-The application allows users to upload sales data and instantly view:
-
-- KPI Metrics
-- Interactive Charts
-- Business Insights
-- Risks Analysis
-- Strategic Recommendations
+The application allows users to upload sales datasets and instantly view key performance indicators (KPIs), business visualizations, and AI-generated recommendations.
 
 ---
 
-## Tech Stack
+## Business Problem
 
-- Python
-- Pandas
-- Streamlit
-- SQL (MySQL)
-- Power BI
-- Gemini AI API
-- GitHub
+Organizations generate large amounts of sales data, but extracting actionable insights often requires manual analysis.
+
+This project automates the process by:
+
+* Calculating important sales KPIs
+* Creating interactive visualizations
+* Identifying business trends
+* Generating AI-powered insights and recommendations
 
 ---
 
 ## Features
 
+### Data Upload
+
+* Upload CSV, XLSX, or XLS sales files
+
 ### KPI Dashboard
 
-- Total Sales
-- Total Profit
-- Total Orders
-- Average Order Value
+* Total Sales
+* Total Profit
+* Total Orders
+* Average Order Value
 
-### Business Visualizations
+### Interactive Visualizations
 
-- Sales by Region
-- Profit by Category
-- Top Products Analysis
-- Sales Trend Analysis
+* Sales by Region
+* Profit by Category
 
-### AI Insights Engine
+### AI-Powered Insights
 
-Automatically generates:
-
-- Key Insights
-- Business Risks
-- Business Recommendations
+* Key Business Insights
+* Business Risks
+* Strategic Recommendations
 
 ---
 
-## Power BI Dashboard
+## Technology Stack
 
-### Executive Overview
-
-- Sales KPIs
-- Sales Trend
-- Sales by Region
-- Dynamic Filters
-
-### Product & Profit Analysis
-
-- Profit by Category
-- Top Profitable Products
-- Discount vs Profit Analysis
-- Sales by Segment
+| Technology   | Purpose                     |
+| ------------ | --------------------------- |
+| Python       | Data Processing             |
+| Pandas       | Data Analysis               |
+| Streamlit    | Web Application             |
+| SQL          | Data Querying               |
+| Power BI     | Dashboarding                |
+| Gemini AI    | Business Insight Generation |
+| Git & GitHub | Version Control             |
 
 ---
 
 ## Project Structure
 
-```text
-AI_Sales_Analytics_Assistant
-│
-├── Data
-├── Notebook
-├── SQL
-├── Power BI
-├── Screenshots
-├── streamlit_app
-│   ├── app.py
-│   ├── requirements.txt
-│   └── .env
-│
+AI_Sales_Analytics_Assistant/
+
+├── Data/
+
+├── Notebook/
+
+├── SQL/
+
+├── Power Bi/
+
+├── Screenshots/
+
+├── streamlit_app/
+
+│ ├── app.py
+
+│ └── requirements.txt
+
 ├── README.md
+
 └── .gitignore
-```
 
-## Business Insights Generated
+---
 
-- Top Sales Region Identification
-- Most Profitable Category Detection
-- Product Profitability Analysis
-- Risk Detection
-- Strategic Recommendations
+## Key Insights Generated
 
-## Future Improvements
+* Top Performing Region
+* Most Profitable Product
+* Highest Revenue Category
+* Business Risks
+* Strategic Growth Recommendations
 
-- Chat with Data
-- Natural Language SQL
-- Forecasting
-- Customer Segmentation
-- RAG Based Analytics Assistant
+---
+
+## Sample KPIs
+
+* Total Sales: $2.29M
+* Total Profit: $286K
+* Total Orders: 5009
+* Average Order Value: $458.61
+
+---
+
+## Future Enhancements
+
+* Interactive Filters
+* Monthly Trend Analysis
+* Customer Segmentation
+* Product Performance Dashboard
+* Downloadable Reports
+* Advanced AI Analytics
+
+---
 
 ## Author
 
 Shivani Kulyal
 
-Data Analyst | Power BI | SQL | Python | GenAI
+Aspiring Data Analyst | Power BI | SQL | Python | Generative AI
+
+GitHub: https://github.com/shivanikulyal
